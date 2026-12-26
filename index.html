@@ -1,8 +1,14 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" style="--pri: #2beeee; --sec: #5d63fd; --htxt: #000000;"><head>
+<html lang="ar" dir="rtl">
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>صيدليات الأمل الحديثة</title>
+<meta name="theme-color" content="#0d9488">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="./manifest.json">
+<title>صيدليتك الذكية</title>
 <style>
 :root{--bg:#f1f5f9;--card:#ffffff;--txt:#1e293b;--mut:#64748b;--brd:#e2e8f0;--pri:#0d9488;--sec:#0284c7;--htxt:#ffffff}
 *{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,-apple-system,Segoe UI,Tahoma,sans-serif}
@@ -73,7 +79,7 @@ header{background:linear-gradient(135deg,var(--pri),var(--sec));color:var(--htxt
 <header id="appHeader">
   <div class="htop">
     <div class="brand">
-      <div id="logoContainer" class="logo">⚕</div>
+      <div id="logoContainer" class="logo">&#9877;</div>
       <div>
         <h1 id="uiName">صيدليات الأمل الحديثة</h1>
         <span id="uiPhone">01000000000 - خدمة توصيل سريعة</span>
@@ -89,17 +95,17 @@ header{background:linear-gradient(135deg,var(--pri),var(--sec));color:var(--htxt
 </div>
 
 <div class="qsrvs">
-  <div class="scard" data-srv="rx"><span>📄</span><div>اطلب بالروشتة</div></div>
-  <div class="scard" data-srv="ins"><span>💳</span><div>طلبات التأمين</div></div>
-  <div class="scard" data-srv="con"><span>🩺</span><div>استشارة وقياسات</div></div>
-  <div class="scard" id="btnOffersQuick"><span>🎁</span><div>عروض الصيدلية</div></div>
+  <div class="scard" data-srv="rx"><span>&#128196;</span><div>اطلب بالروشتة</div></div>
+  <div class="scard" data-srv="ins"><span>&#128179;</span><div>طلبات التأمين</div></div>
+  <div class="scard" data-srv="con"><span>&#129658;</span><div>استشارة وقياسات</div></div>
+  <div class="scard" id="btnOffersQuick"><span>&#127873;</span><div>عروض الصيدلية</div></div>
 </div>
 
-<div class="cats" id="mainCatList"><button type="button" class="cpill " data-cat="all">الكل</button><button type="button" class="cpill " data-cat="offers">العروض</button><button type="button" class="cpill act" data-cat="meds">الأدوية</button><button type="button" class="cpill " data-cat="skincare">العناية بالبشرة</button><button type="button" class="cpill " data-cat="haircare">العناية بالشعر</button><button type="button" class="cpill " data-cat="baby">الأم والطفل</button><button type="button" class="cpill " data-cat="vitamins">الفيتامينات والمكملات</button><button type="button" class="cpill " data-cat="cosmetics">مستحضرات التجميل</button><button type="button" class="cpill " data-cat="personal">العناية الشخصية</button><button type="button" class="cpill " data-cat="devices">الأجهزة والمستلزمات</button><button type="button" class="cpill " data-cat="firstaid">الإسعافات الأولية</button><button type="button" class="cpill " data-cat="marital">الصحة الزوجية</button><button type="button" class="cpill " data-cat="diet">التخسيس والدايت</button></div>
-<div class="scats" id="subCatList"><button type="button" class="spill act" data-sub="all">الكل</button><button type="button" class="spill " data-sub="مسكنات وخافض حرارة">مسكنات وخافض حرارة</button><button type="button" class="spill " data-sub="برد وإنفلونزا">برد وإنفلونزا</button><button type="button" class="spill " data-sub="جهاز هضمي ومعدة">جهاز هضمي ومعدة</button><button type="button" class="spill " data-sub="مضادات حيوية">مضادات حيوية</button><button type="button" class="spill " data-sub="أمراض مزمنة">أمراض مزمنة</button><button type="button" class="spill " data-sub="عظام ومفاصل">عظام ومفاصل</button><button type="button" class="spill " data-sub="قطرات الانف">قطرات الانف</button></div>
-<div class="grid" id="productsGrid"><div class="pcard"><img src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23e2e8f0%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20fill%3D%22%23475569%22%20font-size%3D%2218%22%20font-family%3D%22sans-serif%22%3E%D8%A8%D9%86%D8%A7%D8%AF%D9%88%D9%84%20%D8%A5%D9%83%D8%B3%D8%AA%D8%B1%D8%A7%2024%3C%2Ftext%3E%3C%2Fsvg%3E" class="pimg" alt="بنادول إكسترا 24 قرص"><div class="pinfo"><div><div class="pcat">مسكنات وخافض حرارة</div><div class="pname">بنادول إكسترا 24 قرص</div></div><div><div class="pprice">45 ج.م</div><button type="button" class="addbtn" data-add="1">+ أضف للسلة</button></div></div></div></div>
+<div class="cats" id="mainCatList"></div>
+<div class="scats" id="subCatList"></div>
+<div class="grid" id="productsGrid"></div>
 
-<div class="nfbox" id="notFoundBox" style="display: none;">
+<div class="nfbox" id="notFoundBox">
   <p style="margin-bottom:10px;font-weight:700">لم تجد الدواء أو المنتج الذي تبحث عنه؟</p>
   <button type="button" class="btnw" style="max-width:270px;margin:auto" id="btnMissingMed">اطلب توفير الدواء عبر واتساب</button>
 </div>
@@ -139,18 +145,18 @@ header{background:linear-gradient(135deg,var(--pri),var(--sec));color:var(--htxt
 <div class="modal" id="adminModal"><div class="mcont">
   <div class="mhead"><h3>لوحة تحكم الصيدلية</h3><button type="button" class="cbtn" data-close="adminModal">×</button></div>
   <div class="tabs">
-    <button type="button" class="tbtn" data-tab="prods">المنتجات</button>
+    <button type="button" class="tbtn act" data-tab="prods">المنتجات</button>
     <button type="button" class="tbtn" data-tab="cats">الأقسام والتصنيفات</button>
     <button type="button" class="tbtn" data-tab="brand">الهوية والألوان</button>
-    <button type="button" class="tbtn act" data-tab="qr">الباركود والتصدير</button>
+    <button type="button" class="tbtn" data-tab="qr">الباركود والتصدير</button>
   </div>
 
-  <div id="tab-prods" style="display: none;">
+  <div id="tab-prods">
     <div style="background:#f8fafc;padding:11px;border-radius:10px;margin-bottom:12px;border:1px solid var(--brd)">
       <h4 style="margin-bottom:8px;color:var(--pri)">إضافة دواء / منتج جديد</h4>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
-        <div class="fg"><label>التصنيف الرئيسي</label><select id="npCat" class="fc"><option value="meds">الأدوية</option><option value="skincare">العناية بالبشرة</option><option value="haircare">العناية بالشعر</option><option value="baby">الأم والطفل</option><option value="vitamins">الفيتامينات والمكملات</option><option value="cosmetics">مستحضرات التجميل</option><option value="personal">العناية الشخصية</option><option value="devices">الأجهزة والمستلزمات</option><option value="firstaid">الإسعافات الأولية</option><option value="marital">الصحة الزوجية</option><option value="diet">التخسيس والدايت</option></select></div>
-        <div class="fg"><label>القسم الفرعي</label><select id="npSub" class="fc"><option value="مسكنات وخافض حرارة">مسكنات وخافض حرارة</option><option value="برد وإنفلونزا">برد وإنفلونزا</option><option value="جهاز هضمي ومعدة">جهاز هضمي ومعدة</option><option value="مضادات حيوية">مضادات حيوية</option><option value="أمراض مزمنة">أمراض مزمنة</option><option value="عظام ومفاصل">عظام ومفاصل</option><option value="قطرات الانف">قطرات الانف</option></select></div>
+        <div class="fg"><label>التصنيف الرئيسي</label><select id="npCat" class="fc"></select></div>
+        <div class="fg"><label>القسم الفرعي</label><select id="npSub" class="fc"></select></div>
       </div>
       <div class="fg"><label>اسم الدواء / المنتج *</label><input type="text" id="npName" class="fc" placeholder="مثال: بنادول إكسترا"></div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
@@ -160,11 +166,11 @@ header{background:linear-gradient(135deg,var(--pri),var(--sec));color:var(--htxt
       <div class="fg"><label>صورة المنتج (ضغط تلقائي)</label><input type="file" id="npFile" class="fc" accept="image/*"><img id="npPrev" style="width:60px;height:60px;object-fit:cover;border-radius:8px;margin-top:6px;display:none"></div>
       <button type="button" class="btnp" id="btnAddProd">إضافة المنتج</button>
     </div>
-    <h4>المنتجات المسجلة (<span id="pCount">4</span>)</h4>
-    <div id="adminProdList" style="max-height:240px;overflow-y:auto;margin-top:8px"><div class="arow"><div style="display:flex;align-items:center;gap:8px"><div><strong style="font-size:.85rem">بنادول إكسترا 24 قرص</strong><div style="font-size:.75rem;color:var(--mut)">مسكنات وخافض حرارة - 45 ج.م</div></div></div><button type="button" class="btnd" data-delprod="1">حذف</button></div><div class="arow"><div style="display:flex;align-items:center;gap:8px"><div><strong style="font-size:.85rem">صن بلوك لاروش بوزيه 50 مل</strong><div style="font-size:.75rem;color:var(--mut)">واقي شمس - 680 ج.م</div></div></div><button type="button" class="btnd" data-delprod="2">حذف</button></div><div class="arow"><div style="display:flex;align-items:center;gap:8px"><div><strong style="font-size:.85rem">فيتامين سي 1000 فوار</strong><div style="font-size:.75rem;color:var(--mut)">مناعة - 65 ج.م</div></div></div><button type="button" class="btnd" data-delprod="3">حذف</button></div><div class="arow"><div style="display:flex;align-items:center;gap:8px"><div><strong style="font-size:.85rem">حليب أطفال مرحلة 1 (400 جم)</strong><div style="font-size:.75rem;color:var(--mut)">ألبان أطفال - 240 ج.م</div></div></div><button type="button" class="btnd" data-delprod="4">حذف</button></div></div>
+    <h4>المنتجات المسجلة (<span id="pCount">0</span>)</h4>
+    <div id="adminProdList" style="max-height:240px;overflow-y:auto;margin-top:8px"></div>
   </div>
 
-  <div id="tab-cats" style="display: none;">
+  <div id="tab-cats" style="display:none">
     <div style="background:#f8fafc;padding:11px;border-radius:10px;margin-bottom:12px;border:1px solid var(--brd)">
       <h4 style="margin-bottom:8px;color:var(--pri)">إضافة تصنيف رئيسي جديد</h4>
       <div class="fg"><label>اسم التصنيف</label><input type="text" id="newCatName" class="fc" placeholder="مثال: طب الأعشاب"></div>
@@ -173,15 +179,15 @@ header{background:linear-gradient(135deg,var(--pri),var(--sec));color:var(--htxt
     </div>
     <div style="background:#f8fafc;padding:11px;border-radius:10px;margin-bottom:12px;border:1px solid var(--brd)">
       <h4 style="margin-bottom:8px;color:var(--sec)">إضافة قسم فرعي لتصنيف موجود</h4>
-      <div class="fg"><label>اختر التصنيف الرئيسي</label><select id="targetCatForSub" class="fc"><option value="meds">الأدوية</option><option value="skincare">العناية بالبشرة</option><option value="haircare">العناية بالشعر</option><option value="baby">الأم والطفل</option><option value="vitamins">الفيتامينات والمكملات</option><option value="cosmetics">مستحضرات التجميل</option><option value="personal">العناية الشخصية</option><option value="devices">الأجهزة والمستلزمات</option><option value="firstaid">الإسعافات الأولية</option><option value="marital">الصحة الزوجية</option><option value="diet">التخسيس والدايت</option></select></div>
+      <div class="fg"><label>اختر التصنيف الرئيسي</label><select id="targetCatForSub" class="fc"></select></div>
       <div class="fg"><label>اسم القسم الفرعي الجديد</label><input type="text" id="newSubName" class="fc" placeholder="مثال: قطرات العين"></div>
       <button type="button" class="btns" style="width:100%" id="btnAddSub">إضافة القسم الفرعي</button>
     </div>
     <h4>التصنيفات الحالية</h4>
-    <div id="adminCatList" style="max-height:200px;overflow-y:auto;margin-top:8px"><div class="arow"><div><strong>العروض</strong><div style="font-size:.75rem;color:var(--mut)">خصومات التجميل ، عروض الباقات ، توفير</div></div></div><div class="arow"><div><strong>الأدوية</strong><div style="font-size:.75rem;color:var(--mut)">مسكنات وخافض حرارة ، برد وإنفلونزا ، جهاز هضمي ومعدة ، مضادات حيوية ، أمراض مزمنة ، عظام ومفاصل ، قطرات الانف</div></div></div><div class="arow"><div><strong>العناية بالبشرة</strong><div style="font-size:.75rem;color:var(--mut)">غسول ومنظفات ، مرطبات ، واقي شمس ، سيروم وتفتيح ، علاج حب الشباب</div></div></div><div class="arow"><div><strong>العناية بالشعر</strong><div style="font-size:.75rem;color:var(--mut)">شامبو طبي ، بلسم وحمام كريم ، سيروم وزيوت ، علاج التساقط</div></div></div><div class="arow"><div><strong>الأم والطفل</strong><div style="font-size:.75rem;color:var(--mut)">ألبان أطفال ، حفاضات ، كريمات وعناية ، مستلزمات رضاعة</div></div></div><div class="arow"><div><strong>الفيتامينات والمكملات</strong><div style="font-size:.75rem;color:var(--mut)">فيتامينات عامة ، مناعة ، حوامل ، أوميجا 3</div></div></div><div class="arow"><div><strong>مستحضرات التجميل</strong><div style="font-size:.75rem;color:var(--mut)">مكياج طبي ، مزيلات عرق ، عطور وبودي سبلاش ، عناية بالشفاه</div></div></div><div class="arow"><div><strong>العناية الشخصية</strong><div style="font-size:.75rem;color:var(--mut)">الفم والأسنان ، العناية بالرجل ، العناية بالمرأة</div></div></div><div class="arow"><div><strong>الأجهزة والمستلزمات</strong><div style="font-size:.75rem;color:var(--mut)">أجهزة ضغط وسكر ، أجهزة استنشاق ، سرنجات وشاش ، دعامات طبية</div></div></div><div class="arow"><div><strong>الإسعافات الأولية</strong><div style="font-size:.75rem;color:var(--mut)">مطهرات جروح ، لاصقات طبية ، كريمات حروق</div></div></div><div class="arow"><div><strong>الصحة الزوجية</strong><div style="font-size:.75rem;color:var(--mut)">وسائل حماية ، عناية خاصة</div></div></div><div class="arow"><div><strong>التخسيس والدايت</strong><div style="font-size:.75rem;color:var(--mut)">بدائل السكر ، مكملات تخسيس ، مشروبات عشبية</div></div></div></div>
+    <div id="adminCatList" style="max-height:200px;overflow-y:auto;margin-top:8px"></div>
   </div>
 
-  <div id="tab-brand" style="display: none;">
+  <div id="tab-brand" style="display:none">
     <div class="fg"><label>اسم الصيدلية (تغييره يُحدّث الباركود الخاص تلقائياً)</label><input type="text" id="sName" class="fc"></div>
     <div class="fg"><label>شعار الصيدلية (Logo) بجانب الاسم</label><input type="file" id="sLogoFile" class="fc" accept="image/*"></div>
     <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:11px">
@@ -199,12 +205,12 @@ header{background:linear-gradient(135deg,var(--pri),var(--sec));color:var(--htxt
     <button type="button" class="btnp" id="btnSaveSettings">حفظ البيانات وتحديث الهوية والباركود</button>
   </div>
 
-  <div id="tab-qr" style="display: block;">
+  <div id="tab-qr" style="display:none">
     <div class="qrbox">
-      <h4 style="color:var(--pri);margin-bottom:6px">الباركود الخاص بـ: <span id="qrPharmTitle">صيدليات الأمل الحديثة</span></h4>
+      <h4 style="color:var(--pri);margin-bottom:6px">الباركود الخاص بـ: <span id="qrPharmTitle"></span></h4>
       <p style="font-size:.8rem;color:var(--mut);margin-bottom:10px">كل صيدلية تحصل على رمز QR خاص باسمها ومعرّفها الفريد لفتح نافذتها مباشرة.</p>
       <canvas id="qrCanvas" width="200" height="200" style="border:4px solid #fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.1)"></canvas>
-      <div style="margin-top:8px;font-size:.78rem;color:var(--mut);word-break:break-all" id="qrUrlText">file:///C:/Users/LAPTOP%20SHOP/Downloads/index%20(28).html?pharmacy=PHARM-DEFAULT&amp;name=%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A3%D9%85%D9%84%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9</div>
+      <div style="margin-top:8px;font-size:.78rem;color:var(--mut);word-break:break-all" id="qrUrlText"></div>
       <button type="button" class="btns" style="margin-top:10px;width:100%" id="btnDownloadQR">تحميل صورة الباركود للطباعة</button>
     </div>
     <div style="background:#fffbeb;border:1px solid #fcd34d;padding:12px;border-radius:10px;margin-top:14px">
@@ -215,186 +221,52 @@ header{background:linear-gradient(135deg,var(--pri),var(--sec));color:var(--htxt
   </div>
 </div></div>
 
-<script id="embedded-data" type="application/json">{
+<script id="embedded-data" type="application/json">
+{
   "settings": {
     "pharmId": "PHARM-DEFAULT",
     "name": "صيدليات الأمل الحديثة",
     "logo": "",
-    "priColor": "#2beeee",
-    "secColor": "#5d63fd",
-    "txtColor": "#000000",
-    "whatsapp": "201001661731",
+    "priColor": "#0d9488",
+    "secColor": "#0284c7",
+    "txtColor": "#ffffff",
+    "whatsapp": "201000000000",
     "phones": "01000000000 - خدمة توصيل سريعة",
     "message": "مرحباً بكم في صيدليتنا.. اطلب أدويتك ومستحضرات التجميل أونلاين أو صور الروشتة وسنصلك أينما كنت!",
     "deliveryFee": 15,
     "password": "2026"
   },
   "categories": [
-    {
-      "id": "all",
-      "name": "الكل",
-      "subs": []
-    },
-    {
-      "id": "offers",
-      "name": "العروض",
-      "subs": [
-        "خصومات التجميل",
-        "عروض الباقات",
-        "توفير"
-      ]
-    },
-    {
-      "id": "meds",
-      "name": "الأدوية",
-      "subs": [
-        "مسكنات وخافض حرارة",
-        "برد وإنفلونزا",
-        "جهاز هضمي ومعدة",
-        "مضادات حيوية",
-        "أمراض مزمنة",
-        "عظام ومفاصل",
-        "قطرات الانف"
-      ]
-    },
-    {
-      "id": "skincare",
-      "name": "العناية بالبشرة",
-      "subs": [
-        "غسول ومنظفات",
-        "مرطبات",
-        "واقي شمس",
-        "سيروم وتفتيح",
-        "علاج حب الشباب"
-      ]
-    },
-    {
-      "id": "haircare",
-      "name": "العناية بالشعر",
-      "subs": [
-        "شامبو طبي",
-        "بلسم وحمام كريم",
-        "سيروم وزيوت",
-        "علاج التساقط"
-      ]
-    },
-    {
-      "id": "baby",
-      "name": "الأم والطفل",
-      "subs": [
-        "ألبان أطفال",
-        "حفاضات",
-        "كريمات وعناية",
-        "مستلزمات رضاعة"
-      ]
-    },
-    {
-      "id": "vitamins",
-      "name": "الفيتامينات والمكملات",
-      "subs": [
-        "فيتامينات عامة",
-        "مناعة",
-        "حوامل",
-        "أوميجا 3"
-      ]
-    },
-    {
-      "id": "cosmetics",
-      "name": "مستحضرات التجميل",
-      "subs": [
-        "مكياج طبي",
-        "مزيلات عرق",
-        "عطور وبودي سبلاش",
-        "عناية بالشفاه"
-      ]
-    },
-    {
-      "id": "personal",
-      "name": "العناية الشخصية",
-      "subs": [
-        "الفم والأسنان",
-        "العناية بالرجل",
-        "العناية بالمرأة"
-      ]
-    },
-    {
-      "id": "devices",
-      "name": "الأجهزة والمستلزمات",
-      "subs": [
-        "أجهزة ضغط وسكر",
-        "أجهزة استنشاق",
-        "سرنجات وشاش",
-        "دعامات طبية"
-      ]
-    },
-    {
-      "id": "firstaid",
-      "name": "الإسعافات الأولية",
-      "subs": [
-        "مطهرات جروح",
-        "لاصقات طبية",
-        "كريمات حروق"
-      ]
-    },
-    {
-      "id": "marital",
-      "name": "الصحة الزوجية",
-      "subs": [
-        "وسائل حماية",
-        "عناية خاصة"
-      ]
-    },
-    {
-      "id": "diet",
-      "name": "التخسيس والدايت",
-      "subs": [
-        "بدائل السكر",
-        "مكملات تخسيس",
-        "مشروبات عشبية"
-      ]
-    }
+    {"id":"all","name":"الكل","subs":[]},
+    {"id":"offers","name":"العروض","subs":["خصومات التجميل","عروض الباقات","توفير"]},
+    {"id":"meds","name":"الأدوية","subs":["مسكنات وخافض حرارة","برد وإنفلونزا","جهاز هضمي ومعدة","مضادات حيوية","أمراض مزمنة","عظام ومفاصل"]},
+    {"id":"skincare","name":"العناية بالبشرة","subs":["غسول ومنظفات","مرطبات","واقي شمس","سيروم وتفتيح","علاج حب الشباب"]},
+    {"id":"haircare","name":"العناية بالشعر","subs":["شامبو طبي","بلسم وحمام كريم","سيروم وزيوت","علاج التساقط"]},
+    {"id":"baby","name":"الأم والطفل","subs":["ألبان أطفال","حفاضات","كريمات وعناية","مستلزمات رضاعة"]},
+    {"id":"vitamins","name":"الفيتامينات والمكملات","subs":["فيتامينات عامة","مناعة","حوامل","أوميجا 3"]},
+    {"id":"cosmetics","name":"مستحضرات التجميل","subs":["مكياج طبي","مزيلات عرق","عطور وبودي سبلاش","عناية بالشفاه"]},
+    {"id":"personal","name":"العناية الشخصية","subs":["الفم والأسنان","العناية بالرجل","العناية بالمرأة"]},
+    {"id":"devices","name":"الأجهزة والمستلزمات","subs":["أجهزة ضغط وسكر","أجهزة استنشاق","سرنجات وشاش","دعامات طبية"]},
+    {"id":"firstaid","name":"الإسعافات الأولية","subs":["مطهرات جروح","لاصقات طبية","كريمات حروق"]},
+    {"id":"marital","name":"الصحة الزوجية","subs":["وسائل حماية","عناية خاصة"]},
+    {"id":"diet","name":"التخسيس والدايت","subs":["بدائل السكر","مكملات تخسيس","مشروبات عشبية"]}
   ],
   "products": [
-    {
-      "id": 1,
-      "cat": "meds",
-      "sub": "مسكنات وخافض حرارة",
-      "name": "بنادول إكسترا 24 قرص",
-      "price": 45,
-      "offer": "no",
-      "img": ""
-    },
-    {
-      "id": 2,
-      "cat": "skincare",
-      "sub": "واقي شمس",
-      "name": "صن بلوك لاروش بوزيه 50 مل",
-      "price": 680,
-      "offer": "yes",
-      "img": ""
-    },
-    {
-      "id": 3,
-      "cat": "vitamins",
-      "sub": "مناعة",
-      "name": "فيتامين سي 1000 فوار",
-      "price": 65,
-      "offer": "no",
-      "img": ""
-    },
-    {
-      "id": 4,
-      "cat": "baby",
-      "sub": "ألبان أطفال",
-      "name": "حليب أطفال مرحلة 1 (400 جم)",
-      "price": 240,
-      "offer": "no",
-      "img": ""
-    }
+    {"id":1,"cat":"meds","sub":"مسكنات وخافض حرارة","name":"بنادول إكسترا 24 قرص","price":45,"offer":"no","img":""},
+    {"id":2,"cat":"skincare","sub":"واقي شمس","name":"صن بلوك لاروش بوزيه 50 مل","price":680,"offer":"yes","img":""},
+    {"id":3,"cat":"vitamins","sub":"مناعة","name":"فيتامين سي 1000 فوار","price":65,"offer":"no","img":""},
+    {"id":4,"cat":"baby","sub":"ألبان أطفال","name":"حليب أطفال مرحلة 1 (400 جم)","price":240,"offer":"no","img":""}
   ]
-}</script>
+}
+</script>
 
 <script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function() {
+    navigator.serviceWorker.register('./sw.js').catch(function() {});
+  });
+}
+
 document.addEventListener('DOMContentLoaded', function() {
   var embedded = JSON.parse(document.getElementById('embedded-data').textContent);
   var urlParams = new URLSearchParams(window.location.search);
@@ -616,7 +488,6 @@ document.addEventListener('DOMContentLoaded', function() {
     r.readAsDataURL(file);
   }
 
-  // Event Listeners
   document.getElementById('searchInput').addEventListener('input', renderProducts);
 
   document.getElementById('mainCatList').addEventListener('click', function(e) {
@@ -726,7 +597,6 @@ document.addEventListener('DOMContentLoaded', function() {
     sendWA(m);
   });
 
-  // Admin Events
   document.getElementById('btnOpenAdmin').addEventListener('click', function() {
     document.getElementById('passInp').value = '';
     document.getElementById('loginModal').classList.add('act');
@@ -890,12 +760,11 @@ document.addEventListener('DOMContentLoaded', function() {
     a.click();
   });
 
-  // Start App
   applyBrandUI();
   renderCategories();
   renderProducts();
   populateAdminSelects();
 });
 </script>
-
-</body></html>
+</body>
+</html>
